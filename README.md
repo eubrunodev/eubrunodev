@@ -4,17 +4,11 @@
   - One accent color only: 3fb950 (dark) / 1a7f37 (light). Search for it to change the palette.
   - Every section is separated by a comment line like the ones below.
   - Stats cards come from two public services; if one goes down, delete its <picture> block.
+  - The banner at the top is the file banner.svg, next to this README.
 -->
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="Bruno Martins" width="100%">
-  </picture>
-<h1>Bruno Martins</h1>
-
-<p><b>Automation Developer</b> &nbsp;·&nbsp; <b>AI Development</b> &nbsp;·&nbsp; <b>Software Development</b></p>
+<img src="banner.svg" alt="Bruno Martins" width="100%">
 
 <p><sub>Maringá, PR · Brazil</sub></p>
 
