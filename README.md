@@ -1,70 +1,179 @@
+<!--
+  Profile README · Bruno Martins
+  Editing guide:
+  - One accent color only: 3fb950 (dark) / 1a7f37 (light). Search for it to change the palette.
+  - Every section is separated by a comment line like the ones below.
+  - Stats cards come from two public services; if one goes down, delete its <picture> block.
+-->
+
 <div align="center">
 
-<a href="https://www.youtube.com/watch?v=nTI8C-VNEo8" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=eubrunodev&style=for-the-badge&color=0072ff&label=PROFILE+VIEWS" />
+<h1>Bruno Martins</h1>
+
+<p><b>Automation Developer</b> &nbsp;·&nbsp; <b>AI Development</b> &nbsp;·&nbsp; <b>Software Development</b></p>
+
+<p><sub>Maringá, PR · Brazil</sub></p>
 
 </div>
 
----
+```console
+bruno@lab:~$ whoami
+developer who would rather build the tool than repeat the task
 
-## ⚡ About Me
+bruno@lab:~$ cat focus.txt
+automation · applied AI · software
+```
 
-```ts
+<!-- ─────────────────────────────── ABOUT ─────────────────────────────── -->
+
+## About Me
+
+I like building things that take work off people's hands. Most of what I make starts with a task that
+someone does by hand, over and over, and ends as a script, a bot or a full system that does it on its own.
+
+Today my focus is on process automation, AI applied to development, and the tools and applications
+around them. I enjoy trying new technology early and turning an idea into something that actually runs.
+
+```js
 const bruno = {
-  age:        23,
-  degree:     "Internet Systems @ Unicesumar",
-  roles:      ["Front-end Developer", "Minecraft Plugin Developer", "Automation Developer"],
-  passions:   ["Building UIs", "Games plugins", "Mobile apps"],
-  currently:  "Turning ideas into code ☕",
+  name:      "Bruno Martins",
+  degree:    "Internet Systems @ Unicesumar",
+  focus:     ["Process automation", "AI-powered development", "Software development"],
+  alsoBuilt: ["Front-end interfaces", "Game plugins and mods", "Mobile apps"],
+  currently: "Turning ideas into code",
 };
 ```
 
-## 🛠️ Tech Stack
+<!-- ───────────────────────────── WHAT I DO ───────────────────────────── -->
+
+## What I Do
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Automation Development</h4>
+      <sub><code>01</code></sub>
+      <p>Scripts, bots and scheduled jobs that replace repetitive manual work, and the integrations that connect one system to another.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>AI-Powered Development</h4>
+      <sub><code>02</code></sub>
+      <p>Applications that put AI models to work: model integrations, agents and features that make software a little smarter.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Software Development</h4>
+      <sub><code>03</code></sub>
+      <p>Applications, APIs and tools, from the interface to the server, built to be used and maintained.</p>
+    </td>
+  </tr>
+</table>
+
+<!-- ───────────────────────────── TECH STACK ──────────────────────────── -->
+
+## Tech Stack
+
+Bold marks what I reach for most in automation and AI work.
+
+| | |
+|:--|:--|
+| **Languages** | **`TypeScript`** &nbsp; **`Python`** &nbsp; **`JavaScript`** &nbsp; `Java` &nbsp; `Lua` &nbsp; `PHP` |
+| **Front-end** | `React` &nbsp; `HTML5` &nbsp; `CSS3` &nbsp; `Bootstrap` |
+| **Back-end** | **`Node.js`** &nbsp; `Express` |
+| **Databases & Cloud** | `MongoDB` &nbsp; `MySQL` &nbsp; `Firebase` &nbsp; `Heroku` |
+| **Tools & Environment** | `Git` &nbsp; `Figma` &nbsp; `Android Studio` &nbsp; `WordPress` |
+
+<!-- ─────────────────────────── AUTOMATION LAB ────────────────────────── -->
+
+## Automation Lab
+
+Where the experiments live. Not a list of products, just the kind of work I keep coming back to.
+
+```text
+~/automation-lab
+├── automations/     monitors, scrapers and jobs that run on their own
+├── integrations/    browsers · webhooks · Discord · REST APIs
+├── ai/              model integrations and agents
+└── tools/           CLIs, bots, plugins and mods
+```
+
+```text
+ spot a repetitive task  ──▶  script it  ──▶  make it reliable  ──▶  let it run
+```
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>How I work</b>
+      <p>Start small, automate one step, measure whether it really saves time, then grow it into a system.</p>
+    </td>
+    <td width="50%" valign="top">
+      <b>What I am exploring</b>
+      <p>AI in the development loop, agents that act on real tools, and automations that explain what they did.</p>
+    </td>
+  </tr>
+</table>
+
+<!-- ────────────────────────── FEATURED PROJECTS ──────────────────────── -->
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/eubrunodev/aliexpress-finder">aliexpress-finder</a></h4>
+      <p>A bot that watches AliExpress with your own browser session and posts the deals that match your filters to a Discord channel, with the estimated final price after Brazilian import taxes.</p>
+      <sub><code>TypeScript</code> · <code>Node.js</code> · <code>Playwright</code> · <code>Discord webhooks</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/eubrunodev/palworld-mod">palworld-mod</a></h4>
+      <p>An in-game menu for Palworld with an autopilot that takes you to merchants, and a matchup card that suggests which Pal to send out. Version 0.1.0, tested against a simulated game.</p>
+      <sub><code>Lua</code> · <code>UE4SS</code> · <code>Python</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/eubrunodev/Assistente-Virtual">Assistente-Virtual</a></h4>
+      <p>A voice assistant in Portuguese that listens through the microphone, answers out loud and runs tasks on my computer. An early project, from 2022.</p>
+      <sub><code>Python</code> · <code>SpeechRecognition</code> · <code>Selenium</code> · <code>PyAutoGUI</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/eubrunodev/HS-VINCULAR-DISCORD">HS-VINCULAR-DISCORD</a></h4>
+      <p>A Minecraft plugin that links a player's in-game account to their Discord account through a code generated in an in-game menu. Built in 2021.</p>
+      <sub><code>Java</code> · <code>Minecraft plugin</code> · <code>Discord</code></sub>
+    </td>
+  </tr>
+</table>
+
+<!-- ───────────────────────────── GITHUB STATS ────────────────────────── -->
+
+## GitHub Stats
 
 <div align="center">
 
-**🎨 Front-end**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eubrunodev&theme=github_dark">
+  <img height="170" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eubrunodev&theme=github">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eubrunodev&theme=github_dark">
+  <img height="170" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eubrunodev&theme=github">
+</picture>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**⚙️ Back-end**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-
-**🗄️ Database**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**🔧 Tools & Others**
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=eubrunodev&hide_border=true&background=00000000&ring=3fb950&fire=3fb950&currStreakLabel=3fb950&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d">
+  <img height="125" alt="Contribution streak" src="https://streak-stats.demolab.com?user=eubrunodev&hide_border=true&background=00000000&ring=1a7f37&fire=1a7f37&currStreakLabel=1a7f37&currStreakNum=24292f&sideNums=24292f&sideLabels=57606a&dates=57606a&stroke=d0d7de">
+</picture>
 
 </div>
 
+<!-- ─────────────────────────────── FOOTER ────────────────────────────── -->
+
+<br>
+
 <div align="center">
 
-**📺 Check out my mobile projects on YouTube!**
+<sub><a href="https://www.youtube.com/@eubrunodev6533">YouTube</a> &nbsp;·&nbsp; <a href="https://github.com/eubrunodev?tab=repositories">All repositories</a></sub>
 
-<a href="https://www.youtube.com/@eubrunodev6533" target="_blank">
-  <img src="https://img.shields.io/badge/▶_Watch_Now-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
+<p><i>Less repetitive work. More intelligent solutions.</i></p>
 
 </div>
